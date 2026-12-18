@@ -1,0 +1,218 @@
+2026-12-17 02:14:00 hivespace-portal auth[1133]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:02 hivespace-portal auth[3837]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:03 hivespace-portal auth[6229]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:04 hivespace-portal auth[3818]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:05 hivespace-portal auth[5526]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:06 hivespace-portal auth[8530]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:08 hivespace-portal auth[7343]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:09 hivespace-portal auth[1108]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:10 hivespace-portal auth[2652]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:11 hivespace-portal auth[9507]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:12 hivespace-portal auth[7416]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:14 hivespace-portal auth[2904]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:15 hivespace-portal auth[4848]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:17 hivespace-portal auth[8000]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:18 hivespace-portal auth[1189]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:19 hivespace-portal auth[5337]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:21 hivespace-portal auth[8529]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:22 hivespace-portal auth[1731]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:23 hivespace-portal auth[9867]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:24 hivespace-portal auth[2054]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:25 hivespace-portal auth[8749]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:26 hivespace-portal auth[9182]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:27 hivespace-portal auth[3352]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:28 hivespace-portal auth[3188]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:30 hivespace-portal auth[7953]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:32 hivespace-portal auth[3104]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:33 hivespace-portal auth[4688]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:34 hivespace-portal auth[7492]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:35 hivespace-portal auth[6858]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:36 hivespace-portal auth[9267]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:37 hivespace-portal auth[1151]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:39 hivespace-portal auth[7292]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:40 hivespace-portal auth[2037]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:41 hivespace-portal auth[9143]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:42 hivespace-portal auth[2011]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:43 hivespace-portal auth[9389]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:44 hivespace-portal auth[3164]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:45 hivespace-portal auth[9353]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:47 hivespace-portal auth[2981]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:48 hivespace-portal auth[9606]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:49 hivespace-portal auth[9755]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:50 hivespace-portal auth[9150]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:51 hivespace-portal auth[3100]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:53 hivespace-portal auth[8257]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:54 hivespace-portal auth[4817]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:14:56 hivespace-portal auth[8753]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:14:58 hivespace-portal auth[5810]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:00 hivespace-portal auth[2375]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:01 hivespace-portal auth[5928]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:02 hivespace-portal auth[3948]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:03 hivespace-portal auth[4745]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:05 hivespace-portal auth[5921]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:06 hivespace-portal auth[5744]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:07 hivespace-portal auth[7328]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:09 hivespace-portal auth[7092]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:11 hivespace-portal auth[4917]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:13 hivespace-portal auth[6250]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:14 hivespace-portal auth[1442]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:15 hivespace-portal auth[7756]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:16 hivespace-portal auth[7001]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:18 hivespace-portal auth[8877]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:19 hivespace-portal auth[5962]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:20 hivespace-portal auth[6001]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:22 hivespace-portal auth[8242]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:24 hivespace-portal auth[1674]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:25 hivespace-portal auth[1643]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:26 hivespace-portal auth[3213]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:27 hivespace-portal auth[4709]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:28 hivespace-portal auth[5708]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:29 hivespace-portal auth[8659]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:30 hivespace-portal auth[6634]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:32 hivespace-portal auth[8058]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:33 hivespace-portal auth[7731]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:34 hivespace-portal auth[6482]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:36 hivespace-portal auth[4844]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:38 hivespace-portal auth[4594]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:40 hivespace-portal auth[4823]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:41 hivespace-portal auth[7583]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:42 hivespace-portal auth[7926]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:43 hivespace-portal auth[6582]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:45 hivespace-portal auth[8600]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:46 hivespace-portal auth[8961]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:47 hivespace-portal auth[9417]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:48 hivespace-portal auth[6731]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:50 hivespace-portal auth[7924]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:51 hivespace-portal auth[4857]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:52 hivespace-portal auth[1098]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:53 hivespace-portal auth[1044]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:54 hivespace-portal auth[4180]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:15:56 hivespace-portal auth[8879]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:57 hivespace-portal auth[6143]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:58 hivespace-portal auth[2250]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:15:59 hivespace-portal auth[5717]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:16:00 hivespace-portal auth[1703]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:16:01 hivespace-portal auth[5257]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:16:03 hivespace-portal auth[2828]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:04 hivespace-portal auth[9635]: LOGIN_FAILED user=administrator ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:05 hivespace-portal auth[6032]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:06 hivespace-portal auth[8508]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:07 hivespace-portal auth[6030]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:08 hivespace-portal auth[3573]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:16:09 hivespace-portal auth[9668]: LOGIN_FAILED user=frontdesk ip=203.0.113.45 reason=bad_password
+2026-12-17 02:16:10 hivespace-portal auth[4737]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:11 hivespace-portal auth[4178]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:12 hivespace-portal auth[8738]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:14 hivespace-portal auth[7002]: LOGIN_FAILED user=it.support ip=203.0.113.45 reason=bad_password
+2026-12-17 02:16:15 hivespace-portal auth[1648]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:16 hivespace-portal auth[7008]: LOGIN_FAILED user=admin ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:17 hivespace-portal auth[4946]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+2026-12-17 02:16:19 hivespace-portal auth[1846]: LOGIN_FAILED user=manager.sadia ip=203.0.113.45 reason=bad_password
+2026-12-17 02:16:20 hivespace-portal auth[4691]: LOGIN_SUCCESS user=frontdesk ip=203.0.113.45
+2026-12-17 03:04:52 hivespace-portal auth[7386]: LOGIN_FAILED user=iqra.javed ip=192.0.2.47 reason=bad_password
+2026-12-17 04:24:26 hivespace-portal auth[7622]: LOGIN_FAILED user=ayesha.khan ip=192.0.2.97 reason=bad_password
+2026-12-17 08:08:42 hivespace-portal auth[3373]: LOGIN_SUCCESS user=noor.fatima ip=10.0.1.28
+2026-12-17 08:16:30 hivespace-portal auth[6914]: LOGIN_SUCCESS user=sana.malik ip=10.0.1.22
+2026-12-17 08:37:48 hivespace-portal auth[2276]: LOGIN_SUCCESS user=bilal.ahmed ip=10.0.1.21
+2026-12-17 08:54:12 hivespace-portal auth[6847]: LOGIN_FAILED user=frontdesk ip=10.0.0.5 reason=bad_password
+2026-12-17 08:54:22 hivespace-portal auth[6191]: LOGIN_SUCCESS user=frontdesk ip=10.0.0.5
+2026-12-17 08:55:28 hivespace-portal auth[6737]: LOGIN_SUCCESS user=kiran.shah ip=10.0.1.34
+2026-12-17 08:58:04 hivespace-portal auth[7569]: LOGIN_SUCCESS user=hira.baig ip=10.0.1.24
+2026-12-17 09:04:12 hivespace-portal auth[3106]: LOGIN_FAILED user=noor.fatima ip=192.0.2.15 reason=bad_password
+2026-12-17 09:09:27 hivespace-portal auth[8884]: LOGIN_FAILED user=omar.sheikh ip=192.0.2.23 reason=bad_password
+2026-12-17 09:14:03 hivespace-portal auth[7991]: LOGIN_SUCCESS user=faisal.raza ip=10.0.1.27
+2026-12-17 09:24:40 hivespace-portal auth[7588]: LOGIN_SUCCESS user=it.support ip=10.0.0.7
+2026-12-17 09:33:50 hivespace-portal auth[9788]: LOGIN_SUCCESS user=iqra.javed ip=10.0.1.30
+2026-12-17 09:38:02 hivespace-portal auth[4081]: LOGIN_FAILED user=hira.baig ip=10.0.1.24 reason=bad_password
+2026-12-17 09:38:12 hivespace-portal auth[5745]: LOGIN_FAILED user=hira.baig ip=10.0.1.24 reason=bad_password
+2026-12-17 09:38:22 hivespace-portal auth[8332]: LOGIN_SUCCESS user=hira.baig ip=10.0.1.24
+2026-12-17 09:56:23 hivespace-portal auth[8108]: LOGIN_FAILED user=rabia.noor ip=10.0.1.32 reason=bad_password
+2026-12-17 09:56:33 hivespace-portal auth[7752]: LOGIN_FAILED user=rabia.noor ip=10.0.1.32 reason=bad_password
+2026-12-17 09:56:43 hivespace-portal auth[6916]: LOGIN_SUCCESS user=rabia.noor ip=10.0.1.32
+2026-12-17 10:07:22 hivespace-portal auth[9388]: LOGIN_FAILED user=ayesha.khan ip=10.0.1.20 reason=bad_password
+2026-12-17 10:07:32 hivespace-portal auth[9132]: LOGIN_SUCCESS user=ayesha.khan ip=10.0.1.20
+2026-12-17 10:12:33 hivespace-portal auth[8008]: LOGIN_FAILED user=omar.sheikh ip=10.0.1.29 reason=bad_password
+2026-12-17 10:12:43 hivespace-portal auth[2395]: LOGIN_FAILED user=omar.sheikh ip=10.0.1.29 reason=bad_password
+2026-12-17 10:12:53 hivespace-portal auth[4775]: LOGIN_SUCCESS user=omar.sheikh ip=10.0.1.29
+2026-12-17 10:19:56 hivespace-portal auth[3327]: LOGIN_SUCCESS user=faisal.raza ip=10.0.1.27
+2026-12-17 10:52:12 hivespace-portal auth[3936]: LOGIN_SUCCESS user=zain.abbas ip=10.0.1.25
+2026-12-17 11:41:38 hivespace-portal auth[9288]: LOGIN_SUCCESS user=sana.malik ip=10.0.1.22
+2026-12-17 11:43:12 hivespace-portal auth[1181]: LOGIN_SUCCESS user=usman.tariq ip=10.0.1.23
+2026-12-17 12:11:43 hivespace-portal auth[2078]: LOGIN_FAILED user=faisal.raza ip=10.0.1.27 reason=bad_password
+2026-12-17 12:11:53 hivespace-portal auth[2905]: LOGIN_SUCCESS user=faisal.raza ip=10.0.1.27
+2026-12-17 12:39:46 hivespace-portal auth[3060]: LOGIN_SUCCESS user=talha.mehmood ip=10.0.1.31
+2026-12-17 13:35:08 hivespace-portal auth[4113]: LOGIN_SUCCESS user=kiran.shah ip=10.0.1.34
+2026-12-17 13:45:19 hivespace-portal auth[2081]: LOGIN_FAILED user=sana.malik ip=192.0.2.14 reason=bad_password
+2026-12-17 14:32:00 hivespace-portal auth[2424]: LOGIN_FAILED user=maryam.iqbal ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:06 hivespace-portal auth[4850]: LOGIN_FAILED user=usman.tariq ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:11 hivespace-portal auth[1792]: LOGIN_FAILED user=omar.sheikh ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:16 hivespace-portal auth[1555]: LOGIN_FAILED user=sana.malik ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:21 hivespace-portal auth[8747]: LOGIN_FAILED user=bilal.ahmed ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:27 hivespace-portal auth[8108]: LOGIN_FAILED user=talha.mehmood ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:32 hivespace-portal auth[9504]: LOGIN_FAILED user=faisal.raza ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:38 hivespace-portal auth[9434]: LOGIN_FAILED user=kiran.shah ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:44 hivespace-portal auth[7900]: LOGIN_FAILED user=noor.fatima ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:49 hivespace-portal auth[7921]: LOGIN_FAILED user=bilal.ahmed ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:53 hivespace-portal auth[1130]: LOGIN_FAILED user=omar.sheikh ip=198.51.100.77 reason=bad_password
+2026-12-17 14:32:57 hivespace-portal auth[5095]: LOGIN_FAILED user=omar.sheikh ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:02 hivespace-portal auth[9475]: LOGIN_FAILED user=kiran.shah ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:06 hivespace-portal auth[4729]: LOGIN_FAILED user=faisal.raza ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:11 hivespace-portal auth[2486]: LOGIN_FAILED user=maryam.iqbal ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:16 hivespace-portal auth[5757]: LOGIN_FAILED user=iqra.javed ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:20 hivespace-portal auth[4319]: LOGIN_FAILED user=sana.malik ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:25 hivespace-portal auth[5292]: LOGIN_FAILED user=omar.sheikh ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:29 hivespace-portal auth[4073]: LOGIN_FAILED user=bilal.ahmed ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:34 hivespace-portal auth[3130]: LOGIN_FAILED user=danish.ali ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:38 hivespace-portal auth[2258]: LOGIN_FAILED user=faisal.raza ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:44 hivespace-portal auth[2342]: LOGIN_FAILED user=omar.sheikh ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:48 hivespace-portal auth[4620]: LOGIN_FAILED user=maryam.iqbal ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:52 hivespace-portal auth[8930]: LOGIN_FAILED user=zain.abbas ip=198.51.100.77 reason=bad_password
+2026-12-17 14:33:58 hivespace-portal auth[9639]: LOGIN_FAILED user=faisal.raza ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:02 hivespace-portal auth[9290]: LOGIN_FAILED user=ayesha.khan ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:07 hivespace-portal auth[7992]: LOGIN_FAILED user=usman.tariq ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:12 hivespace-portal auth[5711]: LOGIN_FAILED user=zain.abbas ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:16 hivespace-portal auth[2664]: LOGIN_FAILED user=bilal.ahmed ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:20 hivespace-portal auth[4934]: LOGIN_FAILED user=rabia.noor ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:26 hivespace-portal auth[3682]: LOGIN_FAILED user=bilal.ahmed ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:30 hivespace-portal auth[6265]: LOGIN_FAILED user=iqra.javed ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:36 hivespace-portal auth[6751]: LOGIN_FAILED user=noor.fatima ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:42 hivespace-portal auth[3472]: LOGIN_FAILED user=bilal.ahmed ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:46 hivespace-portal auth[2158]: LOGIN_FAILED user=hira.baig ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:50 hivespace-portal auth[1673]: LOGIN_FAILED user=kiran.shah ip=198.51.100.77 reason=bad_password
+2026-12-17 14:34:55 hivespace-portal auth[7629]: LOGIN_FAILED user=kiran.shah ip=198.51.100.77 reason=bad_password
+2026-12-17 14:35:00 hivespace-portal auth[4727]: LOGIN_FAILED user=danish.ali ip=198.51.100.77 reason=bad_password
+2026-12-17 14:35:06 hivespace-portal auth[4859]: LOGIN_FAILED user=zain.abbas ip=198.51.100.77 reason=bad_password
+2026-12-17 14:35:10 hivespace-portal auth[9787]: LOGIN_FAILED user=noor.fatima ip=198.51.100.77 reason=bad_password
+2026-12-17 14:35:14 hivespace-portal auth[7090]: LOGIN_FAILED user=omar.sheikh ip=198.51.100.77 reason=bad_password
+2026-12-17 14:35:20 hivespace-portal auth[6640]: LOGIN_FAILED user=rabia.noor ip=198.51.100.77 reason=bad_password
+2026-12-17 14:35:24 hivespace-portal auth[2466]: LOGIN_FAILED user=rabia.noor ip=198.51.100.77 reason=bad_password
+2026-12-17 14:35:29 hivespace-portal auth[4567]: LOGIN_FAILED user=danish.ali ip=198.51.100.77 reason=bad_password
+2026-12-17 14:35:34 hivespace-portal auth[7092]: LOGIN_FAILED user=kiran.shah ip=198.51.100.77 reason=bad_password
+2026-12-17 15:25:37 hivespace-portal auth[4300]: LOGIN_SUCCESS user=ayesha.khan ip=10.0.1.20
+2026-12-17 15:29:43 hivespace-portal auth[9340]: LOGIN_SUCCESS user=danish.ali ip=10.0.1.33
+2026-12-17 15:31:32 hivespace-portal auth[5642]: LOGIN_SUCCESS user=sana.malik ip=10.0.1.22
+2026-12-17 15:42:27 hivespace-portal auth[7259]: LOGIN_FAILED user=danish.ali ip=10.0.1.33 reason=bad_password
+2026-12-17 15:42:37 hivespace-portal auth[7953]: LOGIN_FAILED user=danish.ali ip=10.0.1.33 reason=bad_password
+2026-12-17 15:42:47 hivespace-portal auth[3502]: LOGIN_SUCCESS user=danish.ali ip=10.0.1.33
+2026-12-17 15:51:10 hivespace-portal auth[2819]: LOGIN_SUCCESS user=usman.tariq ip=10.0.1.23
+2026-12-17 16:14:54 hivespace-portal auth[2279]: LOGIN_FAILED user=frontdesk ip=10.0.0.5 reason=bad_password
+2026-12-17 16:15:04 hivespace-portal auth[6335]: LOGIN_FAILED user=frontdesk ip=10.0.0.5 reason=bad_password
+2026-12-17 16:15:14 hivespace-portal auth[2004]: LOGIN_SUCCESS user=frontdesk ip=10.0.0.5
+2026-12-17 16:34:50 hivespace-portal auth[2815]: LOGIN_SUCCESS user=omar.sheikh ip=10.0.1.29
+2026-12-17 16:41:43 hivespace-portal auth[9093]: LOGIN_FAILED user=ayesha.khan ip=10.0.1.20 reason=bad_password
+2026-12-17 16:41:53 hivespace-portal auth[4742]: LOGIN_FAILED user=ayesha.khan ip=10.0.1.20 reason=bad_password
+2026-12-17 16:42:03 hivespace-portal auth[4976]: LOGIN_SUCCESS user=ayesha.khan ip=10.0.1.20
+2026-12-17 16:42:26 hivespace-portal auth[8892]: LOGIN_SUCCESS user=manager.sadia ip=10.0.0.6
+2026-12-17 17:01:49 hivespace-portal auth[4540]: LOGIN_SUCCESS user=it.support ip=10.0.0.7
+2026-12-17 17:15:41 hivespace-portal auth[2800]: LOGIN_FAILED user=noor.fatima ip=10.0.1.28 reason=bad_password
+2026-12-17 17:15:51 hivespace-portal auth[6401]: LOGIN_SUCCESS user=noor.fatima ip=10.0.1.28
+2026-12-17 17:19:45 hivespace-portal auth[6330]: LOGIN_SUCCESS user=kiran.shah ip=10.0.1.34
+2026-12-17 17:31:32 hivespace-portal auth[5554]: LOGIN_SUCCESS user=zain.abbas ip=10.0.1.25
+2026-12-17 18:02:19 hivespace-portal auth[9881]: LOGIN_SUCCESS user=maryam.iqbal ip=10.0.1.26
+2026-12-17 18:10:25 hivespace-portal auth[6049]: LOGIN_FAILED user=omar.sheikh ip=10.0.1.29 reason=bad_password
+2026-12-17 18:10:35 hivespace-portal auth[3257]: LOGIN_SUCCESS user=omar.sheikh ip=10.0.1.29
+2026-12-17 18:34:55 hivespace-portal auth[9997]: LOGIN_SUCCESS user=hira.baig ip=10.0.1.24
+2026-12-17 18:44:35 hivespace-portal auth[2987]: LOGIN_SUCCESS user=usman.tariq ip=10.0.1.23
+2026-12-17 19:05:05 hivespace-portal auth[8449]: LOGIN_SUCCESS user=danish.ali ip=10.0.1.33
+2026-12-17 19:06:34 hivespace-portal auth[7567]: LOGIN_SUCCESS user=it.support ip=10.0.0.7
+2026-12-17 20:28:41 hivespace-portal auth[4109]: LOGIN_FAILED user=ayesha.khan ip=192.0.2.210 reason=bad_password
