@@ -1,133 +1,152 @@
-# HiveSpace Coworking – Mini SOC (Task 1: Find the break-in attempts)
+# Coworking auth.log: finding break-in attempts
 
-> **All data in this repository is generated sample data.** It is produced by `generate_auth_log.py`.
-> Nothing here comes from HiveSpace's real systems or real members. All IPs are fake
-> (`10.x` internal, `203.0.113.x` / `198.51.100.x` / `192.0.2.x` are reserved documentation ranges).
+> **All data in this repository is generated sample data.** The names, usernames, hostnames and IP addresses are fake. The attacker IPs come from the reserved documentation ranges (`203.0.113.0/24`, `198.51.100.0/24`) and the members use private `10.20.x.x` addresses. Nothing here comes from a real system.
+
+This is Task 1 of my SOC pipeline project. I generate an sshd-style auth log for a fictional coworking space and use `grep` and `awk` to find the failed logins and the brute-force bursts. The log format and commands are meant to be reused in later tasks.
 
 ## Files
+
 | File | Purpose |
 |---|---|
-| `generate_auth_log.py` | Python 3 script that writes the sample auth log (fixed seed, so output is repeatable) |
-| `auth.log` | Generated log: 218 lines, 1 simulated day (2026-12-17) |
+| `generate_auth_log.py` | Python 3 script that writes `auth.log` (seeded, so the output is reproducible) |
+| `auth.log` | The generated sample log (126 lines, 14-15 Dec 2026) |
 
-## How the sample log was made
-`python3 generate_auth_log.py auth.log` (seed `1218`) writes:
-1. **Normal activity** – 15 members and 3 staff accounts log in during opening hours from internal IPs; about 1 in 5 mistype their password first (1–2 harmless failures).
-2. **Burst 1** – fast brute force from `203.0.113.45` at night, guessing admin-style usernames, ending in one success.
-3. **Burst 2** – slower password spray from `198.51.100.77` across member accounts in the afternoon.
-4. **Background noise** – 6 isolated single failures from random outside IPs.
+## Log format
 
-### Log format
-Space-separated so awk field numbers stay stable (reused in later tasks):
 ```
-$1 date  $2 time  $3 host  $4 service[pid]:  $5 EVENT  $6 user=  $7 ip=  [$8 reason=]
-2026-12-17 02:14:02 hivespace-portal auth[3837]: LOGIN_FAILED user=root ip=203.0.113.45 reason=unknown_user
+Dec 14 02:13:06 cowork-gw sshd[14880]: Failed password for it-admin from 203.0.113.45 port 57730 ssh2
+Dec 14 02:13:00 cowork-gw sshd[18370]: Failed password for invalid user user from 203.0.113.45 port 40821 ssh2
+Dec 14 08:15:00 cowork-gw sshd[55355]: Accepted password for elena from 10.20.1.22 port 49213 ssh2
 ```
+
+Fields (awk, space-separated): `$1` month, `$2` day, `$3` time, `$4` host, `$5` process, then the message. The source IP is the word after `from`.
 
 ## Run it
+
 ```bash
-python3 generate_auth_log.py auth.log
+python3 generate_auth_log.py     # writes auth.log
 ```
 
-## Analysis: commands and what they showed
+## Analysis commands and results
 
-**1. Total failed vs successful logins**
+### 1. How many failed logins in total?
+
 ```bash
-grep -c LOGIN_FAILED auth.log     # 178
-grep -c LOGIN_SUCCESS auth.log    # 40
+grep -c "Failed password" auth.log
 ```
-178 of 218 events are failures – far too many for a small coworking space, so something is wrong.
+```
+92
+```
+92 of 126 lines are failures, which is very high for a small space with 8 members and 3 staff.
 
-**2. Failed logins per source IP**
+### 2. Failed logins per source IP
+
 ```bash
-grep LOGIN_FAILED auth.log | awk '{split($7,a,"="); c[a[2]]++} END{for(ip in c) print c[ip], ip}' | sort -rn | head
+grep "Failed password" auth.log \
+  | awk '{for(i=1;i<=NF;i++) if($i=="from") print $(i+1)}' \
+  | sort | uniq -c | sort -rn
 ```
 ```
-110 203.0.113.45
-45 198.51.100.77
-3 10.0.1.29
-3 10.0.1.20
-3 10.0.0.5
-2 10.0.1.33
-...
+     60 203.0.113.45
+     25 198.51.100.77
+      1 10.20.1.24
+      1 10.20.1.23
+      1 10.20.1.22
+      1 10.20.1.21
+      1 10.20.1.20
+      1 10.20.1.13
+      1 10.20.1.11
 ```
-Two external IPs dominate. Every internal IP has at most 3 failures (normal typos).
+Two external IPs account for 85 of the 92 failures. The seven internal IPs have one failure each, which looks like normal typos.
 
-**3. Failed logins per minute**
+### 3. Failed logins per minute
+
 ```bash
-grep LOGIN_FAILED auth.log | awk '{print $1, substr($2,1,5)}' | sort | uniq -c | sort -rn | head -8
+grep "Failed password" auth.log \
+  | awk '{print $1, $2, substr($3,1,5)}' \
+  | sort | uniq -c | sort -rn | head -12
 ```
 ```
-     47 2026-12-17 02:14
-     46 2026-12-17 02:15
-     17 2026-12-17 02:16
-     13 2026-12-17 14:33
-     12 2026-12-17 14:34
-     12 2026-12-17 14:32
-      8 2026-12-17 14:35
-      2 2026-12-17 16:41
+     16 Dec 14 02:15
+     15 Dec 14 02:16
+     15 Dec 14 02:14
+     14 Dec 14 02:13
+      5 Dec 15 03:43
+      5 Dec 15 03:42
+      5 Dec 15 03:41
+      5 Dec 15 03:40
+      4 Dec 15 03:44
+      1 Dec 15 09:57
+      1 Dec 15 03:45
+      1 Dec 14 09:37
 ```
-Two clear spikes (02:14–02:16 and 14:32–14:35); everything else is 2 or fewer per minute.
+Normal days have at most 1 failure per minute. Two clear spikes stand out.
 
-**4. Failures per IP per minute (threshold ≥ 10)**
+### 4. Failures per IP per minute (5 or more)
+
 ```bash
-grep LOGIN_FAILED auth.log | awk '{split($7,a,"="); k=a[2]" "$1" "substr($2,1,5); c[k]++} END{for(k in c) if(c[k]>=10) print c[k], k}' | sort -k3,4
+grep "Failed password" auth.log \
+  | awk '{for(i=1;i<=NF;i++) if($i=="from") ip=$(i+1); print $1,$2,substr($3,1,5),ip}' \
+  | sort | uniq -c | awk '$1>=5'
 ```
 ```
-47 203.0.113.45 2026-12-17 02:14
-46 203.0.113.45 2026-12-17 02:15
-17 203.0.113.45 2026-12-17 02:16
-12 198.51.100.77 2026-12-17 14:32
-13 198.51.100.77 2026-12-17 14:33
-12 198.51.100.77 2026-12-17 14:34
+     14 Dec 14 02:13 203.0.113.45
+     15 Dec 14 02:14 203.0.113.45
+     16 Dec 14 02:15 203.0.113.45
+     15 Dec 14 02:16 203.0.113.45
+      5 Dec 15 03:40 198.51.100.77
+      5 Dec 15 03:41 198.51.100.77
+      5 Dec 15 03:42 198.51.100.77
+      5 Dec 15 03:43 198.51.100.77
 ```
-Ties each spike to one IP. This ≥10-per-IP-per-minute idea becomes a detection rule in Task 3.
 
-**5. Time window of each burst**
+### 5. Time window per IP
+
 ```bash
-for ip in 203.0.113.45 198.51.100.77; do
-  grep LOGIN_FAILED auth.log | grep "ip=$ip" | awk -v ip=$ip 'NR==1{f=$2} {l=$2; n++} END{print ip, "first="f, "last="l, "failed="n}'
-done
+grep "Failed password" auth.log | awk '{
+  for(i=1;i<=NF;i++) if($i=="from") ip=$(i+1)
+  if(!(ip in f)) f[ip]=$1" "$2" "$3
+  l[ip]=$1" "$2" "$3; c[ip]++
+} END{for(ip in c) print ip, c[ip], "first="f[ip], "last="l[ip]}'
 ```
 ```
-203.0.113.45 first=02:14:00 last=02:16:19 failed=110
-198.51.100.77 first=14:32:00 last=14:35:34 failed=45
+203.0.113.45 60 first=Dec 14 02:13:00 last=Dec 14 02:16:52
+198.51.100.77 25 first=Dec 15 03:40:00 last=Dec 15 03:45:03
 ```
+(The seven internal IPs also appear in the output, one failure each; omitted here.)
 
-**6. Did any burst IP get in?**
+### 6. Which usernames were guessed?
+
 ```bash
-grep LOGIN_SUCCESS auth.log | grep -E "203.0.113.45|198.51.100.77"
+grep -c "invalid user" auth.log
 ```
 ```
-2026-12-17 02:16:20 hivespace-portal auth[4691]: LOGIN_SUCCESS user=frontdesk ip=203.0.113.45
+64
 ```
-One second after the last failure, `203.0.113.45` logged in as `frontdesk`. The brute force **succeeded**.
+64 failures were for usernames that do not exist on the system (`admin`, `test`, `user`, `ubuntu`, `root`). The rest tried real account names (`frontdesk`, `it-admin`).
 
-**7. Which accounts were targeted?**
-```bash
-grep LOGIN_FAILED auth.log | grep 203.0.113.45 | awk '{print $6}' | sort | uniq -c | sort -rn
-```
-```
-     32 user=admin
-     21 user=root
-     16 user=manager.sadia
-     16 user=it.support
-     14 user=administrator
-     11 user=frontdesk
-```
-```bash
-grep 198.51.100.77 auth.log | awk '{print $6}' | sort -u | wc -l     # 15
-```
-Burst 1 tried admin-style and staff usernames; burst 2 touched all 15 member accounts.
+## Finding: the suspicious pattern
 
-## Findings: the suspicious pattern
+**Pattern: SSH brute-force / password-guessing bursts from two external IPs, at night, when no members are logged in.**
 
-| # | Source IP | Window (2026-12-17) | Failures | Pattern |
+| Source IP | Failures | Window | Rate | Behaviour |
 |---|---|---|---|---|
-| 1 | `203.0.113.45` | 02:14:00 – 02:16:19 | 110 | **Brute force**: ~45 failures/min on admin/staff accounts at night, then a **successful login as `frontdesk` at 02:16:20** (likely compromise) |
-| 2 | `198.51.100.77` | 14:32:00 – 14:35:34 | 45 | **Password spraying**: ~12 failures/min, one attempt per ~5 s, rotating across all 15 member accounts |
+| `203.0.113.45` | 60 | 14 Dec 02:13:00 - 02:16:52 | ~15 per minute | Fast burst, cycles through common usernames including staff account names |
+| `198.51.100.77` | 25 | 15 Dec 03:40:00 - 03:45:03 | ~5 per minute | Slower, steady guessing, likely trying to stay under a rate limit |
 
-**Not suspicious (false-positive baseline):** 17 failures from internal `10.x` IPs, at most 3 per IP, each followed by a normal success; plus 6 single failures from outside IPs.
+Why this is suspicious:
+- The volume is 10 to 15 times the normal failure rate, and it arrives in a few minutes instead of being spread across the day.
+- Both bursts happen between 02:00 and 04:00, outside coworking hours.
+- Many attempts use usernames that do not exist (`admin`, `root`, `test`), which real members would not type.
+- Real members and staff only fail once, then succeed on retry. Neither attacker IP ever gets an `Accepted` line, so no login succeeded.
 
-## What I did and why
-I wrote a repeatable generator with a fixed seed so the log is the same every time, kept the line format simple and key=value so grep/awk parsing is reliable, and included normal typos and background noise so the bursts have to be told apart from harmless failures. The format and the per-IP / per-minute commands are reused in Task 2 (pipeline) and Task 3 (detection rules).
+Check that no attacker succeeded:
+```bash
+grep "Accepted" auth.log | grep -E "203\.0\.113\.45|198\.51\.100\.77"   # no output
+```
+
+Recommended follow-up (for later tasks in the pipeline): block both IPs, enable fail2ban or rate limiting, and alert when one IP exceeds about 10 failures per minute.
+
+## Note: what I did and why
+
+I wrote a seeded Python generator so the log is reproducible and contains only fake data. I mixed normal member and staff logins (including occasional typos) with two attack bursts of different speeds, so the analysis has to separate real noise from an attack. I then used `grep` to filter failed lines and `awk` to pull out the source IP and the minute, counting with `sort | uniq -c`. The log format and these commands will be reused in the next SOC pipeline tasks.
